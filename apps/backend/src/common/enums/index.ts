@@ -1,0 +1,114 @@
+export enum UserRole {
+  RESIDENT = 'RESIDENT',
+  MANAGER = 'MANAGER',
+  PROVIDER = 'PROVIDER',
+  SECURITY = 'SECURITY',
+  SUPER_ADMIN = 'SUPER_ADMIN',
+}
+
+export enum UnitType {
+  APARTMENT = 'APARTMENT',
+  VILLA = 'VILLA',
+  OFFICE = 'OFFICE',
+}
+
+export enum MaintenanceCategory {
+  PLUMBING = 'PLUMBING',
+  ELECTRICAL = 'ELECTRICAL',
+  AC = 'AC',
+  CARPENTRY = 'CARPENTRY',
+  PAINTING = 'PAINTING',
+  OTHER = 'OTHER',
+}
+
+export enum MaintenanceStatus {
+  SUBMITTED = 'SUBMITTED',
+  IN_PROGRESS = 'IN_PROGRESS',
+  ASSIGNED = 'ASSIGNED',
+  COMPLETED = 'COMPLETED',
+  CLOSED = 'CLOSED',
+}
+
+export enum Priority {
+  LOW = 'LOW',
+  MEDIUM = 'MEDIUM',
+  HIGH = 'HIGH',
+  URGENT = 'URGENT',
+}
+
+export enum FacilityType {
+  GYM = 'GYM',
+  POOL = 'POOL',
+  BBQ = 'BBQ',
+  MEETING_ROOM = 'MEETING_ROOM',
+  CLUBHOUSE = 'CLUBHOUSE',
+  SPORTS_COURT = 'SPORTS_COURT',
+}
+
+export enum BookingStatus {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  REJECTED = 'REJECTED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum VisitorStatus {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  CHECKED_IN = 'CHECKED_IN',
+  CHECKED_OUT = 'CHECKED_OUT',
+  EXPIRED = 'EXPIRED',
+}
+
+export enum PostType {
+  ANNOUNCEMENT = 'ANNOUNCEMENT',
+  EVENT = 'EVENT',
+  NEWS = 'NEWS',
+  POLL = 'POLL',
+  DISCUSSION = 'DISCUSSION',
+}
+
+export enum ServiceCategory {
+  CLEANING = 'CLEANING',
+  LAUNDRY = 'LAUNDRY',
+  PEST_CONTROL = 'PEST_CONTROL',
+  MAINTENANCE = 'MAINTENANCE',
+  CAR_WASH = 'CAR_WASH',
+  MOVING = 'MOVING',
+}
+
+export enum ServiceBookingStatus {
+  PENDING = 'PENDING',
+  CONFIRMED = 'CONFIRMED',
+  IN_PROGRESS = 'IN_PROGRESS',
+  COMPLETED = 'COMPLETED',
+  CANCELLED = 'CANCELLED',
+}
+
+export enum InvoiceType {
+  COMMUNITY_FEE = 'COMMUNITY_FEE',
+  MAINTENANCE_CHARGE = 'MAINTENANCE_CHARGE',
+  SERVICE_FEE = 'SERVICE_FEE',
+}
+
+export enum InvoiceStatus {
+  PENDING = 'PENDING',
+  PAID = 'PAID',
+  OVERDUE = 'OVERDUE',
+}
+
+export enum ParcelStatus {
+  RECEIVED = 'RECEIVED',
+  NOTIFIED = 'NOTIFIED',
+  COLLECTED = 'COLLECTED',
+}
+
+export enum NotificationType {
+  MAINTENANCE = 'MAINTENANCE',
+  ANNOUNCEMENT = 'ANNOUNCEMENT',
+  VISITOR = 'VISITOR',
+  PAYMENT = 'PAYMENT',
+  PARCEL = 'PARCEL',
+  BOOKING = 'BOOKING',
+  GENERAL = 'GENERAL',
+}
